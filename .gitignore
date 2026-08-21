@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.idea/
+.vscode/
+
+# Generated training artifacts
+artifacts/
+weight/
+*.pth
+*.pt
+*.npz
+*.pkl
+training_log.csv
+wrong_predictions/
+wrong_predictions.csv
+
